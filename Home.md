@@ -1,9 +1,9 @@
 # About AIink
-AIinkは、ChatGPTとVOICEVOXやCOEIROINKを連携し、好きなキャラクターと音声で会話するソフトウェアです。
+AIinkは、ChatGPTとCOEIROINKやVOICEVOXを連携し、好きなキャラクターと音声で会話するソフトウェアです。
 
 ## できること
 AIinkでは、以下のことができます
-- VOICEVOXとCOEIROINKの好きなキャラクターと話すことができる(※1)
+- COEIROINKとVOICEVOXの好きなキャラクターと話すことができる(※1)
 - 音声認識により、実際に声で会話することができる
 - キャラクターのふるまいを設定できる
 - 会話履歴を保存して、後から会話を継続することができる(※2)
