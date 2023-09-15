@@ -1,3 +1,5 @@
+# 詳細は[公式サイト](https://tomakura.com/aiink)をご覧ください
+
 # About AIink
 AIinkは、ChatGPTとCOEIROINKやVOICEVOXを連携し、好きなキャラクターと音声で会話するソフトウェアです。
 
@@ -27,6 +29,10 @@ AIinkは GPL License の下でリリースされています。詳しくは[LICE
 
 # ガイドライン
 AIinkを使用する前に、必ずガイドラインをご覧ください。<br>AIinkのガイドラインは[公式サイト](https://tomakura.com/aiink/guidelines)を参照してください。(※制作中)<br>特に、AIinkを動画などで使用する場合や、コードの修正･再配布する場合などは必ず全て理解した上での使用をお願いいたします。
+
+# ご支援お待ちしております
+**[pixivFANBOX](https://tomakura.fanbox.cc/)**
+<br>月500円でベータ版の試用ができます！
 
 # 脚注
 (※1): COEIROINKやVOICEVOXのキャラクターを使用する場合は、必ず各キャラクターの規約を確認してください。AIinkのガイドラインをご覧ください。
