@@ -33,6 +33,8 @@ AIinkでは、以下のことができます
 **(どちらか片方だけでも動作します)**
 3. (COEIROINKのみ)会話したいキャラクターのMYCOEを"AIink/COEIROINK/speaker_info"の中に解凍してください(普段と同じように入れればOKです)
 
+<br>**COEIROINK･VOICEVOX直下にあるrun.exeを、COEIROINKの方はCOE.exe、VOICEVOXの方はVOX.exeに変更してください！でないと動きません！**
+
 <br><br>AIink内の｢AIink.exe｣をダブルクリックして起動してください。
 
 **設定**
