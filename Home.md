@@ -26,3 +26,10 @@ AIinkでは、以下のことができます
 
 # ライセンス
 AIinkは GPL License の下でリリースされています。詳しくは[LICENSEファイル](https://github.com/tomakura-aren/Aiink/blob/main/LICENSE)を参照してください。
+
+# ガイドライン
+AIinkを使用する前に、必ずガイドラインをご覧ください。<br>AIinkのガイドラインは[公式サイト](https://tomakura.com/aiink/guidelines)を参照してください。<br>特に、AIinkを動画などで使用する場合や、コードの修正･再配布する場合などは必ず全て理解した上での使用をお願いいたします。
+
+# 脚注
+[^1]: COEIROINKやVOICEVOXのキャラクターを使用する場合は、必ず各キャラクターの規約を確認してください。AIinkのガイドラインをご覧ください。
+[^2]: この機能は開発中です。リリースまでしばらくお待ちください。
