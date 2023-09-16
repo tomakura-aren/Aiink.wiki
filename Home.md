@@ -25,7 +25,7 @@ AIinkでは、以下のことができます
 [Releasesページ](https://github.com/tomakura-aren/Aiink/releases)より、最新のAIink_V〇-〇-〇.zipをダウンロードしてください。
 
 **インストールと実行**  
-1. ダウンロードしたzipファイルを適当な場所に置き、解凍してください。(7zipでの解凍が好ましいです)
+1. ダウンロードしたzipファイルを適当な場所に置き、解凍してください。(7zipでの解凍が好ましいです)<br>(※Program Files内には置かないでください)
 2. COEIROINK･VOICEVOXをダウンロードし、ソフト名のフォルダに解凍してください。
 <br><br>(例: COEIROINKフォルダ直下にCOEIROINKのファイルを置く)<br>
 ![image](https://github.com/tomakura-aren/Aiink/assets/38022277/89b360d1-7490-4e89-b396-40d746a7c289)
@@ -35,7 +35,7 @@ AIinkでは、以下のことができます
 
 <br>**COEIROINK･VOICEVOX直下にあるrun.exeを、COEIROINKの方はCOE.exe、VOICEVOXの方はVOX.exeに変更してください！でないと動きません！**
 
-<br><br>AIink内の｢AIink.exe｣をダブルクリックして起動してください。
+<br><br>AIink内の｢AIink.exe｣をダブルクリックして起動してください。<br>｢Windows によって PC が保護されました｣と表示された場合、メッセージ内の｢詳細情報｣をクリックして起動してください。
 
 **設定**
 1. 右下にある｢設定を開く｣を押して設定ウィンドウを開きます。
